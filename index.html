@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Yannik Krone — MSc Computer Science @ EPFL. NLP, ML, Algorithms, Optimization.">
+  <meta name="description" content="Yannik Krone — MSc Computer Science @ EPFL, Visiting Researcher @ MIT CSAIL. Machine learning, language models, interpretability, private and robust decentralized learning, graph algorithms.">
   <title>Yannik Krone</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <nav class="main-nav" id="main-nav">
     <div class="main-nav-links">
       <a href="#about">About</a>
+      <a href="#papers">Papers</a>
       <div class="nav-projects-wrapper">
         <a href="#projects" class="nav-projects-trigger">Projects</a>
         <div class="nav-expand-panel">
@@ -48,22 +49,72 @@
         </div>
         <div class="hero-right">
           <div class="hero-about">
-            <p>I'm a Master's student in Computer Science at EPFL (GPA 5.43/6), with a strong focus on <strong>NLP</strong> and <strong>machine learning</strong>. I'm passionate about turning complex problems into practical solutions—from language models and representation learning to graph algorithms and principled optimization.</p>
-            <p>I'm currently a <strong>Visiting Researcher</strong> at <strong>MIT CSAIL</strong> in the ALFA Group (October 2026–present; planned completion April 2027), conducting my EPFL master's thesis research under Una-May O'Reilly, working with Erik Hemberg, and co-supervised by Martin Jaggi at EPFL. My current research focuses on coevolutionary learning algorithms and mechanistic interpretability.</p>
-            <p>Previously, from March 2025 to June 2026, I was a <strong>Research Assistant</strong> at EPFL's Laboratory of Physics of Biological Systems, where I developed applied ML models to understand how the nervous system encodes information. Working with neuronal and behavioral data, I built models that map neural activity to behavior—bridging scalable learning systems with interpretable representations of how the brain processes and represents the world.</p>
-            <p>Beyond research, I thrive in high-intensity, collaborative settings. At hackathons, my team has taken 2nd and 3rd place at SUI x BSA Web3 events (Proximity, TrustLink). During my Software Engineering internship at Coherent Corp., I automated core processes, built data pipelines, and built a site-wide production scheduler on Google OR-Tools (CP-SAT). At Bloomberg (Software Engineering Intern, June–September 2026, London), I designed and evaluated eight Model Context Protocol (MCP) tools for financial workflows, built an LLM-as-a-judge evaluation pipeline over 150 persona-generated questions requiring multi-step tool use, and received a full-time return offer.</p>
-            <p>Beyond computing, I stay curious: 2nd place at the Swiss Philosophy Olympiad, basketball in the Swiss First Division, and years of guitar. I'm motivated by understanding things deeply and building solutions that make a difference.</p>
+            <p>I'm a Master's student in Computer Science at EPFL (GPA 5.43/6), with a strong focus on <strong>machine learning</strong> and <strong>language models</strong>. I want to understand how neural networks acquire, represent and use information, which draws me to <strong>mechanistic interpretability</strong>. My work so far spans language models, decentralized learning under privacy and adversarial constraints, decoding behavior from biological neurons, and exact graph algorithms.</p>
+            <p>I'm currently a <strong>Visiting Researcher</strong> at <strong>MIT CSAIL</strong> in the ALFA Group (October 2026 – April 2027), writing my EPFL master's thesis with advisors Una-May O'Reilly and Erik Hemberg, and Prof. Martin Jaggi as EPFL co-advisor. I work on <strong>decentralized learning without a central server</strong>, where each client keeps its data differentially private and must withstand malicious (Byzantine) neighbors. I proposed a hybrid method that privately selects and merges several neighbor models, and I'm leading the group's next submission, targeting ICML 2027. After the submission, I plan to explore mechanistic interpretability at CSAIL.</p>
+            <p>Previously, from March 2025 to June 2026, I was a <strong>Research Assistant</strong> at EPFL's Laboratory of the Physics of Biological Systems (Prof. Sahand Jamal Rahi). I analyzed calcium activity in freely moving <em>C. elegans</em> to investigate whether neuronal activity predicts behavior beyond what past behavior alone contains, and contributed decoding and robustness analyses to the lab's manuscript in preparation. In a research project at EPFL's Information and Network Dynamics Laboratory (September 2025 – January 2026), I developed two exact SAT/MaxSAT algorithms for treewidth, released as a <strong>single-author <a href="https://arxiv.org/abs/2611.33695" target="_blank" rel="noopener">arXiv preprint</a></strong>.</p>
+            <p>Beyond research, I thrive in high-intensity, collaborative settings. I led the teams that took 2nd and 3rd place at the Sui x BSA hackathons (Proximity, TrustLink). During my Software Engineering internship at Coherent Corp., I automated core processes, built data pipelines, and built a site-wide production scheduler on Google OR-Tools (CP-SAT). At Bloomberg (Software Engineering Intern, June–September 2026, London), I designed and evaluated eight Model Context Protocol (MCP) tools for financial workflows, built an LLM-as-a-judge evaluation pipeline over 150 persona-generated questions requiring multi-step tool use, and received a full-time return offer.</p>
+            <p>Beyond computing, I stay curious: a silver medal (2nd nationally) at the Swiss Philosophy Olympiad, basketball in the Swiss First Division, and years of guitar. I'm motivated by understanding things deeply and building solutions that make a difference.</p>
           </div>
         </div>
       </div>
       <div class="interests-grid">
-        <div class="interest-widget"><i class="fas fa-language"></i><span>NLP</span></div>
         <div class="interest-widget"><i class="fas fa-brain"></i><span>Machine Learning</span></div>
+        <div class="interest-widget"><i class="fas fa-language"></i><span>Language Models</span></div>
+        <div class="interest-widget"><i class="fas fa-microscope"></i><span>Interpretability</span></div>
+        <div class="interest-widget"><i class="fas fa-shield-halved"></i><span>Private &amp; Robust Learning</span></div>
         <div class="interest-widget"><i class="fas fa-project-diagram"></i><span>Graph Algorithms</span></div>
-        <div class="interest-widget"><i class="fas fa-cubes"></i><span>Structural Methods</span></div>
         <div class="interest-widget"><i class="fas fa-cogs"></i><span>Optimization</span></div>
       </div>
     </header>
+    </section>
+
+    <section class="section-widget widget-papers" id="papers" aria-label="Papers and Preprints">
+      <h2>Papers</h2>
+      <ol class="pub-list">
+        <li class="pub-item">
+          <span class="pub-status pub-status-preprint">Preprint 2026</span>
+          <div class="pub-body">
+            <p class="pub-title"><a href="https://arxiv.org/abs/2611.33695" target="_blank" rel="noopener">SAT-Driven Exact Treewidth via Safe Separators and Structure-Aware Encodings</a></p>
+            <p class="pub-authors"><strong>Y. Krone</strong>. arXiv:2611.33695 [cs.DS], 2026.</p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2611.33695" target="_blank" rel="noopener">arXiv</a><a href="https://arxiv.org/pdf/2611.33695" target="_blank" rel="noopener">PDF</a><a href="https://github.com/NaykinYT/Treewidth" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-status">In prep. for ICML 2027</span>
+          <div class="pub-body">
+            <p class="pub-title">Differentially private, Byzantine-robust decentralized learning with private neighbor selection</p>
+            <p class="pub-authors">ALFA Group, MIT CSAIL; part of my master's thesis.</p>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-status">In prep.</span>
+          <div class="pub-body">
+            <p class="pub-title">Dynamic perturbations reveal <em>C. elegans</em> interneuron interactions</p>
+            <p class="pub-authors">A. Gross, A. Gaydakov, F. Ramezanzade, <strong>Y. Krone</strong>, S. J. Rahi. EPFL.</p>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-status pub-status-course">Course 2025</span>
+          <div class="pub-body">
+            <p class="pub-title"><a href="papers/qwen3-ft-paper.pdf" target="_blank" rel="noopener">Tiny Model, Big Ambitions: Is a Small LLM Up to the STEM Task?</a></p>
+            <p class="pub-authors"><strong>Y. Krone</strong>, A. Clément, Y. Lanzmann, H. Roniger. EPFL CS-552 Modern NLP.</p>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-status pub-status-course">Course 2024</span>
+          <div class="pub-body">
+            <p class="pub-title"><a href="papers/DSE-Report.pdf" target="_blank" rel="noopener">Secure Distributed Computing</a></p>
+            <p class="pub-authors">M. Atallah, I. Golob, <strong>Y. Krone</strong>. EPFL CS-438 Decentralized Systems Engineering.</p>
+          </div>
+        </li>
+        <li class="pub-item">
+          <span class="pub-status pub-status-course">Course 2024</span>
+          <div class="pub-body">
+            <p class="pub-title"><a href="papers/Machine%20Learning%20for%20Early%20Detection%20of%20Growth%20Faltering%20in%20Children%20Under%20Five.pdf" target="_blank" rel="noopener">Machine Learning for Early Detection of Growth Faltering in Children Under Five</a></p>
+            <p class="pub-authors">M. Atallah, <strong>Y. Krone</strong>, A. Mourot. EPFL CS-433 Machine Learning (ML4Science).</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <section class="section-widget widget-projects projects" id="projects" aria-label="Projects">
@@ -89,8 +140,16 @@
               </div>
             </summary>
             <div class="project-more">
-              <p>From March 2025 to June 2026, I held a paid <strong>Research Assistant</strong> position at the <a href="https://www.epfl.ch/labs/lpbs/" target="_blank" rel="noopener">Laboratory of Physics of Biological Systems</a> (LPBS) under <a href="https://www.epfl.ch/labs/lpbs/professor-rahi/" target="_blank" rel="noopener">Prof. Sahand Jamal Rahi</a>. The position supported the lab's PhD researchers. My focus was on the <strong>predictive modeling</strong> side: relating time-series of neuronal activity to the animal's behavior.</p>
-              <p>Working with <em>C. elegans</em> as a model organism, we used simultaneous neuronal and behavioral recordings from freely moving worms during chemotaxis. Second-layer interneurons (RIA, RIB, RIM) integrate sensory and internal signals; the goal was to understand how they encode behaviorally relevant information. I built a machine-learning pipeline for <strong>decoding behavior from neural activity</strong>, with a behavior-only model as the control and cross-validation designed to prevent leakage between neighboring time points. I also reproduced the lab's lag-resolved decoding of crawling direction on its own recordings and three published datasets, and produced the parameter-sensitivity analysis for a lab manuscript in preparation, on which I am a co-author.</p>
+              <p>From March 2025 to June 2026, I held a paid <strong>Research Assistant</strong> position at the <a href="https://www.epfl.ch/labs/lpbs/" target="_blank" rel="noopener">Laboratory of the Physics of Biological Systems</a> (LPBS) under <a href="https://www.epfl.ch/labs/lpbs/professor-rahi/" target="_blank" rel="noopener">Prof. Sahand Jamal Rahi</a>, alongside my MSc. The position supported the lab's PhD researchers. My focus was on the <strong>predictive modeling</strong> side: relating time-series of neuronal activity to the animal's behavior.</p>
+              <p>Working with <em>C. elegans</em> as a model organism, we used simultaneous neuronal and behavioral recordings from freely moving worms during chemotaxis. Second-layer interneurons (RIA, RIB, RIM) integrate sensory and internal signals; the goal was to understand how they encode behaviorally relevant information.</p>
+              <ul>
+                <li>Analyzed calcium activity in freely moving <em>C. elegans</em>, extracted from 3D confocal microscopy with the lab's CNN-based neuron segmentation and tracking pipeline.</li>
+                <li>Investigated whether neuronal activity predicts behavior <strong>beyond the information contained in past behavior alone</strong>, with a behavior-only model as the control.</li>
+                <li>Predicted future and past crawling velocity up to 100 frames away with linear regression, XGBoost and LightGBM, comparing pooled and per-worm models.</li>
+                <li>Tested which neurons encode behavior by evaluating all subsets of up to three of 12 activity traces.</li>
+                <li>Designed leakage-free temporal cross-validation; validated neuron annotations and merged recordings in tested code.</li>
+                <li>For the lab's manuscript <em>Dynamic perturbations reveal C. elegans interneuron interactions</em> (in preparation, co-author), reproduced lag-resolved decoding of crawling direction across four datasets (the lab's recordings and three published datasets) and conducted robustness analyses.</li>
+              </ul>
               <p>This sits at the intersection of applied machine learning, computational neuroscience, and time-series modeling—combining scalable learning systems with interpretable representations of how neural activity maps to behavior over time.</p>
             </div>
           </details>
@@ -102,22 +161,23 @@
               <div class="project-preview">
                 <div class="project-image">
                   <img src="assets/treewidth.jpg?v=2" alt="SAT-driven treewidth" loading="lazy">
-                  <span class="project-badge">Research</span>
+                  <span class="project-badge">arXiv Preprint</span>
                 </div>
                 <div class="project-content">
                   <h3>Separator-Aware SAT Encoding for Exact Treewidth</h3>
                   <p class="project-meta">Algorithms · Graph Theory · SAT/MaxSAT</p>
-                  <p class="project-desc">A SAT-based exact treewidth solver that exploits safe graph separators—articulation points, cliques, almost-cliques—to decompose instances and encode width constraints, sharply cutting timeouts on clustered graphs compared with the baseline encoding.</p>
+                  <p class="project-desc">Two exact SAT/MaxSAT algorithms for treewidth that exploit safe graph separators—articulation points, cliques, almost-cliques—cutting timeouts from about 40% to 2% against the Berg–Järvisalo baseline on 1,040 synthetic clustered graphs. Single-author arXiv preprint.</p>
                   <div class="project-links">
+                    <a href="https://arxiv.org/abs/2611.33695" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://github.com/NaykinYT/Treewidth" target="_blank" rel="noopener">Code</a>
-                    <a href="papers/SAT_Driven_Exact_Treewidth_via_Safe_Separators_and_Structure_Aware_Encodings.pdf" target="_blank" rel="noopener">Paper</a>
                   </div>
                   <span class="expand-hint">Click for details <i class="fas fa-chevron-down"></i></span>
                 </div>
               </div>
             </summary>
             <div class="project-more">
-              <p><strong>Context:</strong> 12 ECTS research project (nearly half a semester) at the <a href="https://indy.epfl.ch/" target="_blank" rel="noopener">INDY Lab</a> (Information and Network Dynamics) at EPFL, supervised by Sepehr Elahi in the group led by <a href="https://people.epfl.ch/matthias.grossglauser" target="_blank" rel="noopener">Prof. Matthias Grossglauser</a> and <a href="https://people.epfl.ch/patrick.thiran" target="_blank" rel="noopener">Prof. Patrick Thiran</a>. Grade: 6/6.</p>
+              <p><strong>Context:</strong> 12 ECTS research project (nearly half a semester, September 2025 – January 2026) at the <a href="https://indy.epfl.ch/" target="_blank" rel="noopener">INDY Lab</a> (Information and Network Dynamics) at EPFL, supervised by Sepehr Elahi in the group led by <a href="https://people.epfl.ch/matthias.grossglauser" target="_blank" rel="noopener">Prof. Matthias Grossglauser</a> and <a href="https://people.epfl.ch/patrick.thiran" target="_blank" rel="noopener">Prof. Patrick Thiran</a>. Grade: 6/6.</p>
+              <p><strong>Preprint:</strong> Y. Krone. <a href="https://arxiv.org/abs/2611.33695" target="_blank" rel="noopener"><em>SAT-Driven Exact Treewidth via Safe Separators and Structure-Aware Encodings</em></a>. arXiv:2611.33695 [cs.DS], 2026 (single author), with plans for a subsequent peer-reviewed publication.</p>
               <p><strong>Treewidth</strong> is a central graph parameter measuring how "tree-like" a graph is; computing it exactly is NP-hard, yet bounded treewidth enables efficient algorithms for many NP-hard problems (CSP, SAT, probabilistic inference, etc.). This project implements a SAT-based exact treewidth solver that embeds <strong>safe graph decompositions</strong> into an incremental SAT/MaxSAT framework.</p>
               <p>The key innovation is a <strong>separator-aware encoding</strong> that exploits graph structure before encoding:</p>
               <ul>
@@ -125,7 +185,7 @@
                 <li><strong>Globally linked width constraints:</strong> Width constraints are integrated across subinstances so that the encoding remains correct when solving decomposed fragments. This avoids invalid decompositions that can arise in naive decomposition-based encodings.</li>
                 <li><strong>Incremental framework:</strong> The solver reuses learned clauses across iterations (binary or linear search over the target width), and supports both SAT (decision) and MaxSAT (optimization) formulations.</li>
               </ul>
-              <p>The implementation (Python 3.13+) supports multiple strategies: iterative binary search, iterative linear search, and MaxSAT—in both standard <strong>Berg–Järvisalo</strong> style and separator-aware variants. A <strong>hybrid solver</strong> combines separator decomposition with heuristic lower/upper bounds and SAT solver enhancements. On about a thousand clustered graphs, the two solvers cut timeouts from 40% of runs for the baseline encoding to 7% and 2%. On PACE 2017 instances there was no gain, which I traced to unbalanced separators that leave one large subproblem.</p>
+              <p>The implementation (Python 3.13+) supports multiple strategies: iterative binary search, iterative linear search, and MaxSAT—in both standard <strong>Berg–Järvisalo</strong> style and separator-aware variants. A recursive meta-solver, <strong>HybridSolver</strong>, combines separator decomposition with heuristic lower/upper bounds and SAT solver enhancements; I established correctness of both approaches. On 1,040 synthetic clustered graphs, the two solvers cut timeouts from about 40% of runs for the Berg–Järvisalo baseline encoding to 7% and 2%, with orders-of-magnitude speedups on structured instances. On PACE 2017 instances there was no gain, which I traced to unbalanced separators that leave one large subproblem.</p>
             </div>
           </details>
         </article>
@@ -145,7 +205,7 @@
                   <p class="project-meta">NLP · Large Language Models · Efficient Training</p>
                   <p class="project-desc">Can a small LLM tutor STEM offline? Fine-tuned Qwen3-0.6B for efficient deployment using DPO, LoRA, quantization, and RAG—exploring how far sub-billion models can go for specialized tutoring.</p>
                   <div class="project-links">
-                    <a href="papers/qwen3-ft-paper.pdf" target="_blank" rel="noopener">Paper</a>
+                    <a href="papers/qwen3-ft-paper.pdf" target="_blank" rel="noopener">Report</a>
                     <span class="project-code-note">Code not publicly available (academic reasons)</span>
                   </div>
                   <span class="expand-hint">Click for details <i class="fas fa-chevron-down"></i></span>
@@ -153,7 +213,7 @@
               </div>
             </summary>
             <div class="project-more">
-              <p><strong>Course:</strong> <a href="https://edu.epfl.ch/coursebook/en/modern-natural-language-processing-CS-552" target="_blank" rel="noopener">CS-552 Modern Natural Language Processing</a> — taught by <a href="https://people.epfl.ch/332696?lang=en" target="_blank" rel="noopener">Prof. Antoine Bosselut</a>. <strong>Group project of 4.</strong></p>
+              <p><strong>Course:</strong> <a href="https://edu.epfl.ch/coursebook/en/modern-natural-language-processing-CS-552" target="_blank" rel="noopener">CS-552 Modern Natural Language Processing</a> — taught by <a href="https://people.epfl.ch/332696?lang=en" target="_blank" rel="noopener">Prof. Antoine Bosselut</a>. <strong>Group project of 4.</strong> Report: <a href="papers/qwen3-ft-paper.pdf" target="_blank" rel="noopener"><em>Tiny Model, Big Ambitions: Is a Small LLM Up to the STEM Task?</em></a></p>
               <p>The project asks: can a small LLM serve as a reliable STEM tutor in resource-constrained settings (e.g. offline, battery-limited)? We fine-tuned <strong>Qwen3-0.6B-Base</strong> using four interconnected components, targeting efficient deployment for educational use. A key finding: <strong>data quality outperformed quantity</strong>, and small models benefit from pipelines that diverge from standard large-model recipes.</p>
               <ul>
                 <li><strong>Reward model (my part):</strong> Aligned the base model with human preferences using <strong>Direct Preference Optimization (DPO)</strong>. Trained on mixed datasets (M1 human labels, HH-RLHF, Nectar, SHP, UltraFeedback, Math Stack Exchange). Best setup: DPO alone on Public/Light (32.3k pairs) with β=0.1—outperforming SFT→DPO. Evaluated with LightEval accuracy and AlpacaEval (GPT-4 as judge). Reward model reached <strong>64.01%</strong> on M1-Bench, <strong>88.82%</strong> on Reward/Stem-Bench vs. 45.65% / 57.86% for the stock Qwen3-0.6B.</li>
@@ -178,7 +238,7 @@
                   <p class="project-meta">Applied ML · Healthcare · Large-Scale Data</p>
                   <p class="project-desc">Predicting malnutrition at a child's next visit from prior consultations—using 16M+ longitudinal records from Burkina Faso to enable early intervention in resource-limited settings.</p>
                   <div class="project-links">
-                    <a href="papers/Machine%20Learning%20for%20Early%20Detection%20of%20Growth%20Faltering%20in%20Children%20Under%20Five.pdf" target="_blank" rel="noopener">Paper</a>
+                    <a href="papers/Machine%20Learning%20for%20Early%20Detection%20of%20Growth%20Faltering%20in%20Children%20Under%20Five.pdf" target="_blank" rel="noopener">Report</a>
                     <span class="project-code-note">Code & data not publicly available (academic/confidentiality constraints)</span>
                   </div>
                   <span class="expand-hint">Click for details <i class="fas fa-chevron-down"></i></span>
@@ -268,7 +328,7 @@
             </summary>
             <div class="project-more">
               <p><strong>Proximity</strong> is a decentralized trust graph for presence verification, built in 24 hours for the SUI x BSA Hackathon 2024. The system uses <strong>Bluetooth</strong> for proximity detection and <strong>blockchain</strong> to record verifiable, immutable presence proofs—creating a real-time on-chain trust graph of who was physically near whom.</p>
-              <p>The architecture spans three components: a <strong>Java backend</strong> (proximity-server) for coordination and Bluetooth logic, a <strong>web demo</strong> (proximity-web-demo) for user interaction, and <strong>Move smart contracts</strong> (proximity-move) on the Sui blockchain for storing and verifying P2P presence proofs. Achieved <strong>2nd place</strong> among 30+ international teams.</p>
+              <p>The architecture spans three components: a <strong>Java backend</strong> (proximity-server) for coordination and Bluetooth logic, a <strong>web demo</strong> (proximity-web-demo) for user interaction, and <strong>Move smart contracts</strong> (proximity-move) on the Sui blockchain for storing and verifying P2P presence proofs. I led our team of four; we took <strong>2nd place</strong> among 30+ international teams.</p>
             </div>
           </details>
         </article>
@@ -294,7 +354,7 @@
             </summary>
             <div class="project-more">
               <p><strong>TrustLink</strong> is a secure escrow system built in 24 hours for the Sui Blockchain Hackathon 2023. It enables trusted exchanges between multiple parties with specific roles, requirements, and conditional actions—all enforced on-chain.</p>
-              <p>The Move smart contracts define modular structures: <strong>TrustedContract</strong> (immutable rules), <strong>TrustedContractHandler</strong> (mutable state), <strong>ContractDescriptor</strong> (steps, requirements, actions, expiration). Participants put items into the contract, confirm steps, and items are released only when all requirements are met. Supports expiration handling, lock/unlock of assets, and a <strong>confirmation key</strong> mechanism to bridge on-chain logic with real-world verification. <strong>3rd place</strong> in the international competition.</p>
+              <p>The Move smart contracts define modular structures: <strong>TrustedContract</strong> (immutable rules), <strong>TrustedContractHandler</strong> (mutable state), <strong>ContractDescriptor</strong> (steps, requirements, actions, expiration). Participants put items into the contract, confirm steps, and items are released only when all requirements are met. Supports expiration handling, lock/unlock of assets, and a <strong>confirmation key</strong> mechanism to bridge on-chain logic with real-world verification. I led the team, which took <strong>3rd place</strong> in the international competition.</p>
             </div>
           </details>
         </article>
@@ -306,52 +366,59 @@
       <p class="resume-intro"><a href="papers/YANNIK%20KRONE%20-%20CV.pdf" target="_blank" rel="noopener" class="cv-link">Full Resume in PDF</a> · <a href="papers/YANNIK%20KRONE%20-%20Master%20Grade%20Transcript.pdf" target="_blank" rel="noopener" class="cv-link">Master Grade Transcript</a></p>
       <ul class="cv-timeline">
         <li class="timeline-item direction-r">
-          <div class="time-wrapper"><span class="time">October 2026 – present</span></div>
+          <div class="time-wrapper"><span class="time">October 2026 – April 2027</span></div>
           <div class="flag-wrapper">
             <a href="https://www.csail.mit.edu/" target="_blank" rel="noopener" class="flag flag-link">MIT CSAIL - Visiting Researcher</a>
-            <div class="desc">Visiting Researcher — ALFA Group (planned completion April 2027). Conducting my EPFL master's thesis research under Una-May O'Reilly, working with Erik Hemberg, and co-supervised by Martin Jaggi at EPFL. Current research focuses on coevolutionary learning algorithms and mechanistic interpretability.</div>
+            <div class="desc">Visiting Researcher — ALFA Group, master's thesis. Advisors: Una-May O'Reilly and Erik Hemberg; EPFL co-advisor: Prof. Martin Jaggi. Took over the group's project on decentralized learning without a central server, where each client keeps its data differentially private and withstands malicious (Byzantine) neighbors, and am leading its next submission (targeting ICML 2027). Proposed a hybrid framework that privately selects and merges several neighbor models; built a new codebase and a large-scale GPU evaluation across non-IID data and a broad range of attacks, with statistical significance tests. Promising early results: when Byzantine neighbors match or outnumber honest ones, the hybrid outperforms state-of-the-art robust baselines, under favorable configurations for the baselines.</div>
           </div>
         </li>
         <li class="timeline-item direction-l">
           <div class="time-wrapper"><span class="time">June – September 2026</span></div>
           <div class="flag-wrapper">
             <a href="https://www.bloomberg.com/company/" target="_blank" rel="noopener" class="flag flag-link">Bloomberg</a>
-            <div class="desc">Software Engineering Intern — London. Designed and evaluated eight Model Context Protocol (MCP) tools for financial workflows; built an LLM-as-a-judge evaluation pipeline over 150 persona-generated questions requiring multi-step tool use; received a full-time return offer.</div>
+            <div class="desc">Software Engineering Intern — London. Designed and evaluated eight Model Context Protocol (MCP) tools for financial workflows; built an LLM-as-a-judge evaluation pipeline over 150 persona-generated questions requiring multi-step tool use; defined a "post-tool-confusion" metric for an agent's reasoning right after a tool call; received a full-time return offer.</div>
           </div>
         </li>
         <li class="timeline-item direction-r">
           <div class="time-wrapper"><span class="time">March 2025 – June 2026</span></div>
           <div class="flag-wrapper">
             <a href="https://www.epfl.ch/labs/lpbs/" target="_blank" rel="noopener" class="flag flag-link">EPFL - Research Assistant</a>
-            <div class="desc">Research Assistant — Laboratory of Physics of Biological Systems (Prof. Sahand Jamal Rahi). Paid position supporting the lab's PhD researchers. Built a machine-learning pipeline for decoding behavior from neural activity in freely moving <em>C. elegans</em>.</div>
+            <div class="desc">Research Assistant — Laboratory of the Physics of Biological Systems (Prof. Sahand Jamal Rahi). Paid position alongside my MSc, supporting the lab's PhD researchers. Built a machine-learning pipeline for decoding behavior from neural activity in freely moving <em>C. elegans</em>, and reproduced lag-resolved decoding across four datasets for the lab's manuscript in preparation.</div>
           </div>
         </li>
         <li class="timeline-item direction-l">
-          <div class="time-wrapper"><span class="time">July – September 2025</span></div>
+          <div class="time-wrapper"><span class="time">September 2025 – January 2026</span></div>
           <div class="flag-wrapper">
-            <a href="https://www.coherent.com" target="_blank" rel="noopener" class="flag flag-link">Coherent Corp.</a>
-            <div class="desc">Software Engineering Intern — Zürich. Automated five production processes in Python and SQL; built an Apache Airflow pipeline that monitors production data and raises alerts; built a site-wide production scheduler on Google OR-Tools (CP-SAT).</div>
+            <a href="https://indy.epfl.ch/" target="_blank" rel="noopener" class="flag flag-link">EPFL - Research Project</a>
+            <div class="desc">Information and Network Dynamics Laboratory — supervised by Sepehr Elahi; group led by Profs. M. Grossglauser and P. Thiran. 12 ECTS, grade 6/6. Developed two exact SAT/MaxSAT algorithms for treewidth; published as a <a href="https://arxiv.org/abs/2611.33695" target="_blank" rel="noopener">single-author arXiv preprint</a>.</div>
           </div>
         </li>
         <li class="timeline-item direction-r">
-          <div class="time-wrapper"><span class="time">Fall 2024 – now</span></div>
+          <div class="time-wrapper"><span class="time">July – September 2025</span></div>
           <div class="flag-wrapper">
-            <div class="flag">EPFL - MSc Computer Science</div>
-            <div class="desc">MSc Computer Science — Machine Learning, Modern NLP, Systems for Data Management and Data Science, Software Security, Decentralized Systems Engineering. GPA: 5.43/6.</div>
+            <a href="https://www.coherent.com" target="_blank" rel="noopener" class="flag flag-link">Coherent Corp.</a>
+            <div class="desc">Software Engineering Intern — Zürich. Automated five production processes in Python and SQL, saving about 16 hours of clean-room work per week; built an Apache Airflow pipeline that monitors production data and raises alerts; estimated process durations from noisy records with a Gaussian mixture model, cutting error by about 25%; built a site-wide production scheduler on Google OR-Tools (CP-SAT).</div>
           </div>
         </li>
         <li class="timeline-item direction-l">
+          <div class="time-wrapper"><span class="time">2024 – 2027</span></div>
+          <div class="flag-wrapper">
+            <div class="flag">EPFL - MSc Computer Science</div>
+            <div class="desc">MSc Computer Science — GPA 5.43/6 over all 90 coursework credits. Selected courses: Modern Natural Language Processing, Machine Learning, Foundations of Probabilistic Proofs, Systems for Data Management and Data Science, Software Security, Decentralized Systems Engineering. Master's thesis research at MIT CSAIL.</div>
+          </div>
+        </li>
+        <li class="timeline-item direction-r">
           <div class="time-wrapper"><span class="time">Fall 2024</span></div>
           <div class="flag-wrapper">
             <div class="flag">EPFL - Teaching Assistant</div>
             <div class="desc">Teaching Assistant (paid) — General Physics: Mechanics (Prof. Christophe Galland) and General Physics: Electromagnetism (Prof. Fabio Avino).</div>
           </div>
         </li>
-        <li class="timeline-item direction-r">
+        <li class="timeline-item direction-l">
           <div class="time-wrapper"><span class="time">September 2021 – July 2024</span></div>
           <div class="flag-wrapper">
             <div class="flag">EPFL - BSc Computer Science</div>
-            <div class="desc">BSc Computer Science — System Programming, Machine Learning, Theory of Computation, Algorithms, Functional Programming, Parallelism and Concurrency, Computer Architecture, Cryptography, Software Engineering. Exchange year at Politecnico di Milano.</div>
+            <div class="desc">BSc Computer Science — Algorithms, Theory of Computation, Probability and Statistics, Machine Learning, Functional Programming, Parallelism and Concurrency, System Programming, Computer Architecture, Cryptography, Software Engineering. Exchange year (third year of the BSc, 2023–2024) at Politecnico di Milano.</div>
           </div>
         </li>
       </ul>
@@ -381,7 +448,7 @@
               <div class="award-preview">
                 <h4 class="award-title">Proximity — Decentralized Trust Graph for Presence Verification</h4>
                 <div class="award-meta">2nd Place · SUI x BSA 24h Web3 Hackathon 2024 · $20K Prize Pool</div>
-                <div class="award-desc">Bluetooth and blockchain–based system for verifiable P2P presence proofs. Backend, web demo, Move smart contracts. Among 30+ international teams.</div>
+                <div class="award-desc">Led a team of four building a Bluetooth and blockchain–based system for verifiable P2P presence proofs. Backend, web demo, Move smart contracts. Among 30+ international teams.</div>
                 <span class="expand-hint">Click for details <i class="fas fa-chevron-down"></i></span>
               </div>
             </summary>
@@ -397,7 +464,7 @@
               <div class="award-preview">
                 <h4 class="award-title">TrustLink — Secure Smart Contract Escrow</h4>
                 <div class="award-meta">3rd Place · SUI x BSA 24h Web3 Hackathon 2023 · $25K Prize Pool</div>
-                <div class="award-desc">Trustless escrow system with Move smart contracts. Modular structures for requirements, actions, expiration. Full-stack dApp.</div>
+                <div class="award-desc">Led the team that built a trustless escrow system with Move smart contracts. Modular structures for requirements, actions, expiration. Full-stack dApp.</div>
                 <span class="expand-hint">Click for details <i class="fas fa-chevron-down"></i></span>
               </div>
             </summary>
