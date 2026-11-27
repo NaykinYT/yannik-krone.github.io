@@ -3,7 +3,7 @@
 MSc Computer Science @ EPFL · Visiting Researcher @ MIT CSAIL (ALFA Group)  
 Machine Learning · Language Models · Interpretability · Private & Robust Learning · Graph Algorithms  
 
-[Website](https://naykinyt.github.io/yannik-krone.github.io/) · [CV (PDF)](https://naykinyt.github.io/yannik-krone.github.io/papers/YANNIK%20KRONE%20-%20CV.pdf) · [arXiv preprint](https://arxiv.org/abs/2611.33695) · [LinkedIn](https://www.linkedin.com/in/yannik-krone-690a212b7/)
+[Website](https://naykinyt.github.io/yannik-krone.github.io/) · [arXiv preprint](https://arxiv.org/abs/2611.33695) · [LinkedIn](https://www.linkedin.com/in/yannik-krone-690a212b7/)
 
 ---
 

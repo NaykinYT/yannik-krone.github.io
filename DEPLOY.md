@@ -12,5 +12,5 @@ git push origin main
 ```
 
 Keep all links in `index.html` relative (the site lives under a sub-path), and do not
-rename files in `papers/`: the CV links directly to the reports there, and the CV itself
-is served as `papers/YANNIK KRONE - CV.pdf`.
+rename files in `papers/`: the CV links directly to the reports there. The CV and grade
+transcripts are deliberately not published on the site.
