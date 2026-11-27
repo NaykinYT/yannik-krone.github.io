@@ -1,11 +1,16 @@
-# Deploy to yannik-krone.github.io
+# Deploy
 
-1. Create a new GitHub repo named `yannik-krone.github.io` (no README)
+The site is served by GitHub Pages from the `main` branch of
+`NaykinYT/yannik-krone.github.io`, as a project page:
 
-2. Push from this folder:
-   ```bash
-   git remote add origin https://github.com/yannik-krone/yannik-krone.github.io.git
-   git push -u origin main
-   ```
+**https://naykinyt.github.io/yannik-krone.github.io/**
 
-3. GitHub Pages will serve the site at **https://yannik-krone.github.io**
+To publish changes, push to `main`:
+
+```bash
+git push origin main
+```
+
+Keep all links in `index.html` relative (the site lives under a sub-path), and do not
+rename files in `papers/`: the CV links directly to the reports there, and the CV itself
+is served as `papers/YANNIK KRONE - CV.pdf`.
